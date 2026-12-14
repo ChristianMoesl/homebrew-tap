@@ -2,7 +2,7 @@
 class Radar < Formula
   desc "Terminal dashboard for tasks and development workspaces"
   homepage "https://github.com/ChristianMoesl/radar"
-  version "0.7.0"
+  version "0.8.1"
   license "MIT"
 
   depends_on "fd"
@@ -14,19 +14,19 @@ class Radar < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/ChristianMoesl/radar/releases/download/v0.7.0/radar_v0.7.0_darwin_arm64.tar.gz"
-      sha256 "6c090cf81c0b554ac272089360a29c4f785924f85fdd3defed47526c232c4eec"
+      url "https://github.com/ChristianMoesl/radar/releases/download/v0.8.1/radar_v0.8.1_darwin_arm64.tar.gz"
+      sha256 "28a78f850cf8a04d777d8f571aa4cd7a885239838409a2e1a582eb06b21c4f45"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ChristianMoesl/radar/releases/download/v0.7.0/radar_v0.7.0_linux_amd64.tar.gz"
-      sha256 "32e872901c46443d2b8093866647fee238f3654811ed34fe3e4a4adb1c1ba236"
+      url "https://github.com/ChristianMoesl/radar/releases/download/v0.8.1/radar_v0.8.1_linux_amd64.tar.gz"
+      sha256 "56316ebfcfe737fc4ff0a5c85ae7beb2e77b4fd5f288335c92fcb71d3052a946"
     end
     on_arm do
-      url "https://github.com/ChristianMoesl/radar/releases/download/v0.7.0/radar_v0.7.0_linux_arm64.tar.gz"
-      sha256 "cd5cc19d8b7f708fd10cecf2c2bd314c759868acc96ec1b5b7916cb1c269d474"
+      url "https://github.com/ChristianMoesl/radar/releases/download/v0.8.1/radar_v0.8.1_linux_arm64.tar.gz"
+      sha256 "28c265e6d284e88809fed16530cda8b50de45b93d3632928f2423c8fbbf87dee"
     end
   end
 
